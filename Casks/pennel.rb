@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "pennel" do
-  version "0.1.53"
-  sha256 "08be2ec7b534f953e390401a7c1cc0d07b70348f65f0cc324ae8ae3f654b0873"
+  version "0.1.54"
+  sha256 "33c1c9b148e6599ae39cd47eb60148116a6a0d59c6a0051800fcb96802f71845"
 
   url "https://github.com/pennel-app/pennel/releases/download/v#{version}/Pennel_#{version}_aarch64.dmg"
   name "Pennel"
